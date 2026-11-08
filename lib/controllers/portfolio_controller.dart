@@ -154,7 +154,7 @@ class PortfolioController {
   ];
 
   final String aboutMe = """
-I am a motivated 3rd-semester BSCS student and Flutter Developer from Rahim Yar Khan. 
+I am a motivated 4th-semester BSCS student and Flutter Developer from Rahim Yar Khan. 
 I specialize in building full-stack applications with Firebase and Stripe. 
 Currently, I am exploring AI automation with Python and advanced State Management in Flutter.
 """;
@@ -163,7 +163,6 @@ Currently, I am exploring AI automation with Python and advanced State Managemen
     {"name": "Flutter", "icon": Icons.mobile_friendly},
     {"name": "Dart", "icon": Icons.code},
     {"name": "Firebase", "icon": Icons.cloud_done},
-    {"name": "Python", "icon": Icons.terminal},
     {"name": "SQLite", "icon": Icons.storage},
     {"name": "Stripe", "icon": Icons.payments},
     {"name": "Java/C++", "icon": Icons.settings_suggest},

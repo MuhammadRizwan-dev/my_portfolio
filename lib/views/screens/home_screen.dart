@@ -171,10 +171,6 @@ class HomeScreen extends StatelessWidget {
                             const Row(
                               children: [
                                 StatBadge(number: "6+", label: "Projects"),
-                                SizedBox(width: 20),
-                                StatBadge(number: "3+", label: "Yrs Exp"),
-                                SizedBox(width: 20),
-                                StatBadge(number: "2", label: "Clients"),
                               ],
                             ),
 
