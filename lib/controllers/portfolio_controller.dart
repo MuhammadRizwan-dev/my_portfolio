@@ -5,7 +5,7 @@ class PortfolioController {
   final String fullName = "MUHAMMAD RIZWAN";
   final String heroDescription = "Crafting Digital Solutions with Flutter & AI";
   final String email = "m.rizwandeveloper02@gmail.com";
-  final String phone = "0313-5057231";
+  final String phone = "0304-7486882";
   final String location = "Rahim Yar Khan, Punjab, Pakistan";
   final List<SocialLinkModel> socialLinks = [
     SocialLinkModel(

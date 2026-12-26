@@ -338,7 +338,7 @@ class HomeScreen extends StatelessWidget {
                     value: controller.phone,
                     onTap: () => launchUrl(
                       Uri.parse(
-                        "https://wa.me/${controller.phone.replaceAll('-', '')}",
+                        "https://wa.me/92${controller.phone.substring(1).replaceAll('-', '')}",
                       ),
                     ),
                   ),
